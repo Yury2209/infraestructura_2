@@ -161,6 +161,9 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 
 ## Fase 2. Clonar el código fuente
 
+<img width="741" height="535" alt="image" src="https://github.com/user-attachments/assets/bbe6defc-bdf4-4b8e-bea6-f9c7698a24f8" />
+
+En este paso descargamos y abrimos los archivos de el docente que proporciono
 ### Paso 2.1. Clonar el repositorio
 
 En PowerShell (terminal de VS Code), una vez publicado por el docente:
@@ -194,6 +197,12 @@ ecored-oracle/
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
+
+<img width="769" height="573" alt="image" src="https://github.com/user-attachments/assets/34fa3342-2dac-45e5-a1e4-05c0f450c9fc" />
+
+
+En este paso buscamos y copiamos la cadena de ecored_low
+
 ### Paso 3.2. Crear el archivo de variables de entorno
 
 ```powershell
@@ -207,6 +216,10 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="1503" height="267" alt="image" src="https://github.com/user-attachments/assets/de735175-0474-45a0-ab1b-d0b041c05ded" />
+
+Lo que se hizo en este paso fue crear o activar .env reemplazar los datos
+
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
@@ -220,8 +233,17 @@ py -3.12 -m venv .venv
 ```
 <img width="1163" height="418" alt="image" src="https://github.com/user-attachments/assets/749869a2-48ca-4d6f-8aa8-d2a42b9112b0" />
 
+Explicacion de lo que se realizo
+Se hizo un entorno virtual aislado llamado .venv usando Python 3.13 (py -3.13 -m venv .venv) para separar las librerías de este proyecto del resto del sistema y evitar conflictos de versiones; luego, mediante el intérprete interno de ese entorno (.\.venv\Scripts\python.exe -m pip install -r requirements.txt), descargaste e instalaste todas las dependencias necesarias que requiere app.py (como el servidor web y el conector hacia Oracle) dejándolas listas para ejecutar el backend.
 
 ### Paso 4.2. Ejecutar el backend
+
+<img width="882" height="168" alt="image" src="https://github.com/user-attachments/assets/83b2fac7-732b-47c6-8698-ddc4114fa964" />
+
+
+Explicacion:
+El servidor de Flask ya inició y está escuchando en el puerto 5000 ([http://127.0.0.1:5000](http://127.0.0.1:5000) y [http://10.57.31.22:5000](http://10.57.31.22:5000)), con el modo de depuración apagado y el aviso normal del servidor de desarrollo de Werkzeug.
+
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
