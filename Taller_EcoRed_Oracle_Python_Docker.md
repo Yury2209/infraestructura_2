@@ -1,3 +1,4 @@
+
 # Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker Yury Paola Velez Arias
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
@@ -217,6 +218,8 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+<img width="1163" height="418" alt="image" src="https://github.com/user-attachments/assets/749869a2-48ca-4d6f-8aa8-d2a42b9112b0" />
+
 
 ### Paso 4.2. Ejecutar el backend
 
